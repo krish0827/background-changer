@@ -23,9 +23,9 @@
     Reset – Type reset or clear to start over.
 
 🛠 Installation
-1. Clone or Download
-git clone https://github.com/your-repo/ai-background-replacer.git
-cd ai-background-replacer
+1. Clone or Download[
+git clone https://github.com/krish0827/background-changer.git
+cd background-changer
 
 2. Install Dependencies
 
